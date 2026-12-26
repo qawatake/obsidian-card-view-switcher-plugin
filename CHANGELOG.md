@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.14](https://github.com/qawatake/obsidian-card-view-switcher-plugin/compare/0.4.13...0.4.14) - 2026-12-26
+
+### Changes
+- deps: weekly dependency updates (2026-12-18) by @qawatake in https://github.com/qawatake/obsidian-card-view-switcher-plugin/pull/133
+- deps: weekly dependency updates (2026-12-26) by @qawatake in https://github.com/qawatake/obsidian-card-view-switcher-plugin/pull/135
+- ci: do not use the mise cache in the release job by @qawatake in https://github.com/qawatake/obsidian-card-view-switcher-plugin/pull/136
+- ci: do not keep the checkout token in the release job by @qawatake in https://github.com/qawatake/obsidian-card-view-switcher-plugin/pull/137
+
 ## [0.4.13](https://github.com/qawatake/obsidian-card-view-switcher-plugin/compare/0.4.12...0.4.13) - 2026-12-12
 
 ### Changes
