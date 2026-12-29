@@ -38,20 +38,15 @@ export function sortResultItemsInFilePathSearch(
 	items: FilePathSearchResultItem[],
 ): FilePathSearchResultItem[] {
 	return items.sort((a, b) => {
-		if (a.name === null && b.name === null) {
-			return 0;
+		if (a.name === null) return b.name === null ? 0 : 1;
+		if (b.name === null) return -1;
+
+		if (a.name.score !== b.name.score) {
+			return b.name.score - a.name.score;
 		}
 
-		if (a.path !== null && b.path !== null) {
-			if (a.name === null || b.name === null) return 0;
-			if (a.name.score !== b.name.score) {
-				return b.name?.score - a.name?.score;
-			}
-
-			return a.file.name <= b.file.name ? -1 : 1;
-		}
-
-		return a.name === null ? 1 : -1;
+		if (a.file.name === b.file.name) return 0;
+		return a.file.name < b.file.name ? -1 : 1;
 	});
 }
 
