@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.15](https://github.com/qawatake/obsidian-card-view-switcher-plugin/compare/0.4.14...0.4.15) - 2026-12-29
+
+### Changes
+- fix: resolve workflow files with native paths in the pinning check by @zhyunran in https://github.com/qawatake/obsidian-card-view-switcher-plugin/pull/138
+- fix: rank file names before folder-only matches in normal search by @zhyunran in https://github.com/qawatake/obsidian-card-view-switcher-plugin/pull/139
+
 ## [0.4.14](https://github.com/qawatake/obsidian-card-view-switcher-plugin/compare/0.4.13...0.4.14) - 2026-12-26
 
 ### Changes
