@@ -5,12 +5,12 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
-const dir = new URL("../.github/workflows/", import.meta.url);
+const dir = join(import.meta.dirname, "..", ".github", "workflows");
 const files = readdirSync(dir).filter((f) => /\.ya?ml$/.test(f));
 const errors = [];
 
 for (const file of files) {
-  const lines = readFileSync(join(dir.pathname, file), "utf8").split("\n");
+  const lines = readFileSync(join(dir, file), "utf8").split("\n");
   lines.forEach((line, i) => {
     const m = line.match(/^\s*-?\s*uses:\s*["']?([^"'\s#]+)/);
     if (!m) return;
